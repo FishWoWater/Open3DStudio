@@ -1,3 +1,5 @@
+
+
 # Open3DStudio
 
 [![Apache2.0 License](https://img.shields.io/badge/License-Apache2.0-green.svg)](LICENSE)
@@ -58,7 +60,7 @@ The available models are up to the API backend, refer to [3DAIGC-API](https://gi
 npm install --legacy-peer-deps
 npm run dev
 ## For web: Open [http://localhost:3000](http://localhost:3000)
--## or desktop: Electron app launches automatically
+## For desktop: Electron app launches automatically
 
 
 # build the app and ship it for specific platform 
@@ -73,4 +75,3 @@ Check out [Vibe Coding Prompts](./docs/vibe_coding/) for the whole developing pr
 
 ## License
 The code and application is licensed under [Apache2.0 License](LICENSE).
-
